@@ -1,0 +1,11 @@
+/* 可調整的外觀設定集中在這裡（古風：宣紙、深木、朱紅、金） */
+:root{
+  --bg:#f1e6cf; --surface:#fbf5e6; --ink:#2e2118; --muted:#6e5a47; --line:#c3a57a;
+  --accent:#963422; --accent-soft:#f0dcc0; --warn:#8a5a12; --warn-soft:#f6e3b8;
+  --wood:#3d2416; --wood-light:#5a3822; --gold:#e6c57c;
+  --radius:4px; --shadow:0 8px 22px rgba(60,35,15,.22);
+  --sidebar-w:240px; --content-w:920px; --gap:16px;
+  --font:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --font-title:"Kaiti TC","BiauKai","DFKai-SB","Noto Serif TC",serif;
+  --speed:.3s;
+}
