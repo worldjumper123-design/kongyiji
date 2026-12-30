@@ -1,6 +1,6 @@
 (function(){
 const $=s=>document.querySelector(s), main=$('#main'), side=$('#sidebar');
-const {pages,playUrl}=window.SITE, imgs=window.IMAGES;
+const {pages}=window.SITE, imgs=window.IMAGES;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt)e.textContent=txt;return e};
 const order=[...pages].sort((a,b)=>(a.id==='home'?0:+a.no)-(b.id==='home'?0:+b.no));
@@ -17,13 +17,10 @@ function picture(id,small){
 side.innerHTML=order.map(p=>`<a href="#${p.id}"><span>${p.no}</span>${p.title}</a>`).join('');
 
 function home(){
-  const start=/^https:\/\//.test(playUrl)
-    ?`<a class="cta" href="${playUrl}" rel="noopener" target="_blank">開始遊玩</a>`
-    :'<span class="cta empty">開始遊玩（連結待填）</span>';
   const link=(id,t,d)=>`<a class="card" href="#${id}"><h3>${t}</h3><p>${d}</p></a>`;
   return `<div class="hero"><div data-img="087"></div><div class="plaque"><p class="eyebrow">晚清魯鎮 · 互動劇情遊戲</p><h1>孔乙己：<br>這次本小姐可沒死！</h1>
   <p>走進魯鎮，在咸亨酒店遇見那位嘴硬、好面子的女讀書人。她的命運，未必只有原作那一種。</p>
-  ${start}<a class="cta" href="#beginner">新手教學</a><a class="cta alt" href="#intro">認識作品</a></div></div>
+  <a class="cta" href="#beginner">新手教學</a><a class="cta alt" href="#intro">認識作品</a></div></div>
   <section><h2>作品特色</h2><div class="grid">${link('guide','三種開局','店小二、孔乙己，或自創角色')}${link('map','探索魯鎮','從咸亨酒店走向街巷')}${link('endings','十種結局','第 31 天揭曉命運')}</div></section>
   <section><h2>角色與場景精選</h2><div class="grid"><a class="card" href="#characters"><div data-img="01"></div><h3>孔乙己</h3></a><a class="card" href="#map"><div data-img="075"></div><h3>咸亨酒店</h3></a><a class="card" href="#map"><div data-img="079"></div><h3>石橋河道</h3></a></div></section>
   <section><h2>最新公告</h2><article class="card"><span class="tag">第一版預覽</span><p>網站架構完成，設定與圖片陸續補充。</p></article></section>
