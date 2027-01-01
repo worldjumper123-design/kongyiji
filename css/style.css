@@ -112,3 +112,6 @@ img.pic{aspect-ratio:auto;height:auto}
 .table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;background:var(--surface)}
 th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.comic{max-width:720px;margin:0 auto}
+.mapwrap{overflow-x:auto}
+.mapwrap .pic{min-width:900px}

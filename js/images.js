@@ -114,5 +114,9 @@ window.IMAGES=[
  {"id": "111", "category": "角色", "group": "NPC", "title": "茶館｜茶館老闆", "url": "img/F111.webp", "w": 1344, "h": 756, "alt": "茶館｜茶館老闆", "note": ""},
  {"id": "112", "category": "角色", "group": "NPC", "title": "當鋪｜當鋪掌櫃", "url": "img/F112.webp", "w": 1344, "h": 756, "alt": "當鋪｜當鋪掌櫃", "note": ""},
  {"id": "113", "category": "角色", "group": "NPC", "title": "手工作坊｜工匠", "url": "img/F113.webp", "w": 1344, "h": 756, "alt": "手工作坊｜工匠", "note": ""},
- {"id": "114", "category": "角色", "group": "NPC", "title": "米糧雜貨鋪｜雜貨店老闆", "url": "img/F114.webp", "w": 1344, "h": 756, "alt": "米糧雜貨鋪｜雜貨店老闆", "note": ""}
+ {"id": "114", "category": "角色", "group": "NPC", "title": "米糧雜貨鋪｜雜貨店老闆", "url": "img/F114.webp", "w": 1344, "h": 756, "alt": "米糧雜貨鋪｜雜貨店老闆", "note": ""},
+ {"id": "G115", "category": "網漫", "group": "網漫", "title": "第 01 話　魯鎮・咸亨酒店（店小二模式）", "url": "img/G115.webp", "w": 860, "h": 4016, "alt": "第 01 話　魯鎮・咸亨酒店（店小二模式）", "note": ""},
+ {"id": "G116", "category": "網漫", "group": "網漫", "title": "第 02 話　魯鎮・孔乙己（自由角色模式）", "url": "img/G116.webp", "w": 860, "h": 4558, "alt": "第 02 話　魯鎮・孔乙己（自由角色模式）", "note": ""},
+ {"id": "G117", "category": "網漫", "group": "網漫", "title": "第 03 話　清晨・啟程（孔乙己模式）", "url": "img/G117.webp", "w": 860, "h": 4575, "alt": "第 03 話　清晨・啟程（孔乙己模式）", "note": ""},
+ {"id": "G118", "category": "場景", "group": "場景", "title": "魯鎮地圖", "url": "img/G118.webp", "w": 1536, "h": 1024, "alt": "魯鎮地圖", "note": ""}
 ];

@@ -35,7 +35,7 @@ function gallery(root){
   const names=['立繪','表情','動作','NPC','場景','物品','事件','結局','全部（不含結局）'];
   const warn=el('p','spoiler','劇透警告：以下是十種結局的 CG。');
   const show=cat=>{
-    list=imgs.filter(i=>cat.startsWith('全部')?i.group!=='結局':i.group===cat);
+    list=imgs.filter(i=>cat.startsWith('全部')?i.group!=='結局'&&i.group!=='網漫':i.group===cat);
     warn.hidden=cat!=='結局';
     grid.replaceChildren(...list.map((d,n)=>{const b=el('button','thumb');b.append(picture(d.id,true),el('span','cap',d.id+'　'+d.title));b.onclick=()=>{idx=n;draw();box.showModal()};return b}));
     bar.querySelectorAll('button').forEach(b=>{const on=b.textContent===cat;b.setAttribute('aria-pressed',on);b.style.background=on?'var(--accent-soft)':''});
@@ -55,7 +55,7 @@ function render(focus){
   if(box.open)box.close();
   main.style.animation='none';void main.offsetWidth;main.style.animation='';
   main.innerHTML=p.id==='home'?home():`<p class="eyebrow">分類 ${p.no}</p><h1>${p.title}</h1>${p.body}`;
-  main.querySelectorAll('[data-img]').forEach(n=>n.replaceWith(picture(n.dataset.img,n.dataset.img!=='087')));
+  main.querySelectorAll('[data-img]').forEach(n=>n.replaceWith(picture(n.dataset.img,!/^(087|G1)/.test(n.dataset.img))));
   const g=$('#gallery');if(g)gallery(g);
   /* 頁內次級導覽 */
   const heads=[...main.querySelectorAll('h2')];
